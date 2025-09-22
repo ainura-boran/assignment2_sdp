@@ -1,3 +1,6 @@
+package product.SoftwareEngineering;
+import product.Student;
+
 public class SeStudent extends Student {
     @Override
     public void printStudent() {
